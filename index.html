@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ABA Cloths Showroom</title>
+  <style>
+    body{margin:0;font-family:Arial,sans-serif;background:#0f172a;color:#e5e7eb}
+    .wrap{max-width:1100px;margin:auto;padding:24px}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#111827;border-radius:18px}
+    .logo{display:flex;gap:12px;align-items:center;font-weight:700}
+    .mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#f97316;color:#fff}
+    .nav a{color:#cbd5e1;margin-left:14px;text-decoration:none}
+    .hero{display:grid;grid-template-columns:1.3fr .9fr;gap:22px;align-items:center;padding:42px 0}
+    .card{background:#111827;border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:22px}
+    .heroimg{min-height:360px;border-radius:24px;background:linear-gradient(135deg,#1f2937,#0f172a);display:grid;place-items:center;border:1px solid rgba(255,255,255,.12)}
+    .heroimg .aba{font-size:72px;font-weight:900;letter-spacing:6px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .item{padding:18px;border-radius:20px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12)}
+    .item a{text-decoration:none;color:inherit;display:block}
+    .wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+    @media(max-width:900px){.hero,.grid{grid-template-columns:1fr}.nav{flex-direction:column;gap:12px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="logo"><div class="mark">ABA</div><div>ABA Cloths Showroom</div></div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="card">
+        <h1>Style for Every Day.<br>প্রতিদিনের জন্য স্টাইল।</h1>
+        <p>Welcome to ABA Cloths Showroom. আমরা মানসম্মত পোশাক সরবরাহ করি।</p>
+      </div>
+      <div class="heroimg">
+        <div>
+          <div class="aba">ABA</div>
+          <small>CLOTHS SHOWROOM</small>
+        </div>
+      </div>
+    </main>
+
+    <section id="products">
+      <h2>Products / প্রোডাক্ট</h2>
+      <div class="grid">
+        <div class="item"><a href="men.html"><h3>Men's Wear</h3><p>Tap to view men's dress collection.</p></a></div>
+        <div class="item"><a href="women.html"><h3>Women's Wear</h3><p>Tap to view women's dress collection.</p></a></div>
+        <div class="item"><a href="kids.html"><h3>Kids' Wear</h3><p>Tap to view kids' dress collection.</p></a></div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding:30px 0 90px">
+      <h2>Contact / যোগাযোগ</h2>
+      <p>WhatsApp button ব্যবহার করে অর্ডার করো।</p>
+    </section>
+  </div>
+  <a class="wa" href="https://wa.me/8801887895927" target="_blank">WhatsApp</a>
+</body>
+</html>
